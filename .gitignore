@@ -1,0 +1,11 @@
+# Arquivos temporarios de build/debug
+*.tmp
+
+# Logs de execucao (a pasta logs/ continua versionada pelo .gitkeep)
+logs/*.log
+
+# Credenciais do ambiente ativo
+backend/.env
+
+# PID do processo em execucao (estado de runtime, nao codigo)
+pids/
